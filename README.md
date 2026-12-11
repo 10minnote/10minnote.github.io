@@ -17,6 +17,7 @@
 | `robots.txt`, `sitemap.xml` | 검색 노출용 |
 
 - 배포: 저장소 `main` 브랜치 루트를 GitHub Pages가 그대로 서빙(legacy build). `*.github.io` 저장소라 첫 푸시에서 Pages가 자동 활성화되었습니다.
+- 0원 무료 맛보기(`https://www.postype.com/@10min-note/post/23845589`) 배너는 히어로 CTA 아래·책장 상단·헤더 메뉴·FAQ·푸터에 걸려 있고, 주소는 `build_site.py`의 `FREE_URL` 상수 하나로 관리합니다. 무료 글이 바뀌면 이 값만 고쳐 재빌드하면 됩니다.
 - 책 카드의 과목·단계 필터는 `index.html` 안의 `data-subject`, `data-stage` 속성과 소량의 자바스크립트로 동작합니다. 카드 HTML은 빌드 시점에 미리 렌더링되어 자바스크립트가 없어도 전체 목록이 보입니다.
 
 ## 갱신 방법
