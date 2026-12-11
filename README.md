@@ -1,0 +1,26 @@
+# 10분 컷 내신노트 — 공식 쇼룸
+
+고1 2학기 기말고사 4단계 33권(요약집 6 · 기본 50제 15 · 1등급 씹어먹기 6 · 내신 서술형 6)을 모아 둔 공식 쇼룸입니다.
+결제와 열람은 포스타입에서 이루어지며, 이 사이트는 상품 안내와 포스타입 링크만 담당합니다.
+
+- 라이브: https://10minnote.github.io/
+- 포스타입: https://www.postype.com/@10min-note (시리즈 `고1 2학기 기말고사`, ID 1726395)
+- 인스타그램: https://www.instagram.com/scie_ncpage/
+
+## 구조
+
+| 경로 | 설명 |
+|---|---|
+| `index.html` | 사이트 전체(스타일·스크립트 포함 단일 파일) |
+| `covers/*.jpg` | 책 표지 480×600 (4:5), 포스타입 대표 이미지에서 추출 |
+| `fonts/noto-*.woff2` | Noto Sans KR 400·500·700·800·900 서브셋 (사용 글자만) |
+| `robots.txt`, `sitemap.xml` | 검색 노출용 |
+
+- 배포: 저장소 `main` 브랜치 루트를 GitHub Pages가 그대로 서빙(legacy build). `*.github.io` 저장소라 첫 푸시에서 Pages가 자동 활성화되었습니다.
+- 책 카드의 과목·단계 필터는 `index.html` 안의 `data-subject`, `data-stage` 속성과 소량의 자바스크립트로 동작합니다. 카드 HTML은 빌드 시점에 미리 렌더링되어 자바스크립트가 없어도 전체 목록이 보입니다.
+
+## 갱신 방법
+
+책 목록·가격·링크는 워크스페이스의 `work/site-build/books.json`에서 관리하고,
+`python3 work/site-build/build_site.py && python3 work/site-build/build_covers.py && python3 work/site-build/build_fonts.py`
+순으로 다시 만든 뒤 이 저장소에 커밋·푸시하면 반영됩니다. 새 책이 늘어 글자가 추가되면 `build_fonts.py`가 폰트 서브셋을 다시 만들어 누락을 막습니다.
