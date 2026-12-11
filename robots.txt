@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://10minnote.github.io/sitemap.xml
