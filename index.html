@@ -137,6 +137,30 @@ h1 span{color:var(--lime)}
 .btn-ghost:hover{border-color:rgba(247,245,239,.4);background:rgba(255,255,255,.04)}
 .fine{margin:14px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:#7E8894}
 
+/* free tasting (0원 맛보기) */
+.free{display:flex;align-items:center;gap:16px;margin:26px 0 0;padding:15px 17px;border:1px solid var(--lime);
+  background:rgba(217,242,92,.1);transition:background .14s ease,transform .14s ease}
+.free:hover{background:rgba(217,242,92,.17);transform:translateY(-1px)}
+.free-txt{flex:1;min-width:0}
+.free-k{display:inline-block;background:var(--lime);color:#0B0F14;font-family:var(--mono);font-size:10px;
+  font-weight:700;letter-spacing:.08em;padding:3px 7px;border-radius:2px}
+.free-txt p{margin:9px 0 0;font-size:15px;font-weight:800;letter-spacing:-.025em;line-height:1.4;color:#fff}
+.free-txt em{display:block;margin-top:5px;font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:#A8B2BE}
+.free-go{flex:0 0 auto;background:var(--lime);color:#0B0F14;font-family:var(--mono);font-size:11.5px;font-weight:700;
+  letter-spacing:.02em;padding:11px 14px;border-radius:2px;white-space:nowrap;box-shadow:0 1px 0 #A8C93B}
+@media(max-width:559px){.free{flex-direction:column;align-items:stretch;gap:12px}.free-go{text-align:center}}
+
+.free-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:24px 0 0;padding:12px 14px;
+  border:1px solid #C9DE6A;background:#F2F8D2}
+.free-bar .tag{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.06em;
+  background:var(--ink);color:var(--lime);padding:3px 7px;border-radius:2px}
+.free-bar b{font-size:14px;font-weight:800;letter-spacing:-.025em}
+.free-bar .d{font-size:12.5px;color:#4E5864}
+.free-bar a{margin-left:auto;font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--cobalt);
+  border-bottom:1px solid rgba(44,72,232,.28);padding-bottom:1px;white-space:nowrap}
+.free-bar a:hover{color:#1B32B8;border-bottom-color:#1B32B8}
+@media(max-width:559px){.free-bar{gap:6px 10px}.free-bar b{font-size:13.5px}.free-bar a{margin-left:0}}
+
 .panel{border:1px solid var(--paper-line);background:rgba(255,255,255,.028)}
 .panel-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--paper-line)}
 .panel-h p{margin:0;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:#98A2AE}
@@ -297,6 +321,7 @@ details p a{color:var(--cobalt);border-bottom:1px solid rgba(44,72,232,.3)}
       <a href="#roadmap">4단계 로드맵</a>
       <a href="#shelf">33권 책장</a>
       <a href="#pass">멤버십</a>
+      <a href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">무료 맛보기</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="head-cta" href="https://www.postype.com/@10min-note" target="_blank" rel="noopener">포스타입 ↗</a>
@@ -320,6 +345,14 @@ details p a{color:var(--cobalt);border-bottom:1px solid rgba(44,72,232,.3)}
           <a class="btn btn-primary" href="https://www.postype.com/@10min-note/membership" target="_blank" rel="noopener">올인원 패스 월 9,900원 <small>33권 무제한</small></a>
           <a class="btn btn-ghost" href="#shelf">전체 책장 보기</a>
         </div>
+        <a class="free" href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">
+          <span class="free-txt">
+            <span class="free-k">🎁 무료 맛보기 · 0원</span>
+            <p>전 과목 2학기 기말 함정 TOP 30 체크리스트 PDF 바로 받기</p>
+            <em>국·수·과·사·한·기가 6과목 30개 · A4 6장 · 로그인만 하면 무료 다운로드</em>
+          </span>
+          <span class="free-go">무료로 받기 →</span>
+        </a>
         <p class="fine">단권 1,900~2,500P · A4 PDF · 포스타입에서 결제 후 바로 열람</p>
       </div>
       <aside class="panel" aria-label="세트 구성">
@@ -400,6 +433,12 @@ details p a{color:var(--cobalt);border-bottom:1px solid rgba(44,72,232,.3)}
         <p class="sec-no">02 / LIBRARY</p>
         <h2>33권 전체 책장</h2>
         <p class="sub">과목과 단계로 걸러 보세요. 카드를 누르면 포스타입의 실제 상품 페이지로 이동합니다.</p>
+      </div>
+      <div class="free-bar">
+        <span class="tag">0원</span>
+        <b>🎁 무료 맛보기 — 전 과목 2학기 기말 함정 TOP 30 체크리스트</b>
+        <span class="d">살지 고르기 전에 먼저 0원으로 받아 보세요</span>
+        <a href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">PDF 바로 받기 →</a>
       </div>
       <div class="filters">
         <div class="filter-row" role="group" aria-label="과목 필터">
@@ -1093,6 +1132,9 @@ details p a{color:var(--cobalt);border-bottom:1px solid rgba(44,72,232,.3)}
           <p>문항마다 키워드별 부분점수 채점표와 감점 포인트, 모범 답안이 붙어 있습니다. 답을 외우는 대신 "무엇을 쓰면 점수가 남는지"를 표로 확인하고 스스로 채점합니다.</p></details>
         <details><summary>멤버십을 해지하면 어떻게 되나요?</summary>
           <p>가입·해지와 열람 기간은 포스타입 멤버십 정책을 따릅니다. 해지 후 이용 가능 범위는 가입 화면의 플랜 설명에서 확인해 주세요.</p></details>
+        <details><summary>무료로 먼저 볼 수 있나요?</summary>
+          <p>네. 전 과목 시험 전날 함정 TOP 30을 담은 체크리스트 PDF를 0원으로 받을 수 있습니다.
+          <a href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">무료 맛보기 PDF 바로 받기</a> — 로그인만 하면 다운로드되고, 1단원 미리보기와 같은 식으로 먼저 확인한 뒤 필요한 권만 고르면 됩니다.</p></details>
         <details><summary>문제 오류를 발견하면?</summary>
           <p>인스타그램 <a href="https://www.instagram.com/scie_ncpage/" target="_blank" rel="noopener">@scie_ncpage</a> DM으로 책 이름과 페이지를 보내 주세요. 확인 후 수정합니다.</p></details>
       </div>
@@ -1113,6 +1155,7 @@ details p a{color:var(--cobalt);border-bottom:1px solid rgba(44,72,232,.3)}
       <a href="https://www.postype.com/@10min-note/series/1726395" target="_blank" rel="noopener">시리즈 전체</a>
       <a href="https://www.postype.com/@10min-note/membership" target="_blank" rel="noopener">멤버십 패스</a>
       <a href="https://www.instagram.com/scie_ncpage/" target="_blank" rel="noopener">인스타그램 @scie_ncpage</a>
+      <a href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">무료 맛보기 PDF (0원)</a>
     </nav>
   </div>
 </footer>
