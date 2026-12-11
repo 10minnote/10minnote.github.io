@@ -142,8 +142,9 @@ h1 span{color:var(--lime)}
   background:rgba(217,242,92,.1);transition:background .14s ease,transform .14s ease}
 .free:hover{background:rgba(217,242,92,.17);transform:translateY(-1px)}
 .free-txt{flex:1;min-width:0}
-.free-k{display:inline-block;background:var(--lime);color:#0B0F14;font-family:var(--mono);font-size:10px;
+.free-k{display:inline-flex;align-items:center;gap:5px;background:var(--lime);color:#0B0F14;font-family:var(--mono);font-size:10px;
   font-weight:700;letter-spacing:.08em;padding:3px 7px;border-radius:2px}
+.free-k .em{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;font-size:13px;letter-spacing:0;line-height:1}
 .free-txt p{margin:9px 0 0;font-size:15px;font-weight:800;letter-spacing:-.025em;line-height:1.4;color:#fff}
 .free-txt em{display:block;margin-top:5px;font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:#A8B2BE}
 .free-go{flex:0 0 auto;background:var(--lime);color:#0B0F14;font-family:var(--mono);font-size:11.5px;font-weight:700;
@@ -151,15 +152,17 @@ h1 span{color:var(--lime)}
 @media(max-width:559px){.free{flex-direction:column;align-items:stretch;gap:12px}.free-go{text-align:center}}
 
 .free-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:24px 0 0;padding:12px 14px;
-  border:1px solid #C9DE6A;background:#F2F8D2}
+  border:1px solid #C9DE6A;background:#F2F8D2;transition:border-color .14s,background .14s}
+.free-bar:hover{border-color:#AFCB3E;background:#EDF6C2}
 .free-bar .tag{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.06em;
   background:var(--ink);color:var(--lime);padding:3px 7px;border-radius:2px}
 .free-bar b{font-size:14px;font-weight:800;letter-spacing:-.025em}
+.free-bar .em{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif}
 .free-bar .d{font-size:12.5px;color:#4E5864}
-.free-bar a{margin-left:auto;font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--cobalt);
+.free-bar .go{margin-left:auto;font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--cobalt);
   border-bottom:1px solid rgba(44,72,232,.28);padding-bottom:1px;white-space:nowrap}
-.free-bar a:hover{color:#1B32B8;border-bottom-color:#1B32B8}
-@media(max-width:559px){.free-bar{gap:6px 10px}.free-bar b{font-size:13.5px}.free-bar a{margin-left:0}}
+.free-bar:hover .go{color:#1B32B8;border-bottom-color:#1B32B8}
+@media(max-width:559px){.free-bar{gap:6px 10px}.free-bar b{font-size:13.5px}.free-bar .go{margin-left:0}}
 
 .panel{border:1px solid var(--paper-line);background:rgba(255,255,255,.028)}
 .panel-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--paper-line)}
@@ -347,7 +350,7 @@ details p a{color:var(--cobalt);border-bottom:1px solid rgba(44,72,232,.3)}
         </div>
         <a class="free" href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">
           <span class="free-txt">
-            <span class="free-k">🎁 무료 맛보기 · 0원</span>
+            <span class="free-k"><span class="em">🎁</span> 무료 맛보기 · 0원</span>
             <p>전 과목 2학기 기말 함정 TOP 30 체크리스트 PDF 바로 받기</p>
             <em>국·수·과·사·한·기가 6과목 30개 · A4 6장 · 로그인만 하면 무료 다운로드</em>
           </span>
@@ -434,12 +437,12 @@ details p a{color:var(--cobalt);border-bottom:1px solid rgba(44,72,232,.3)}
         <h2>33권 전체 책장</h2>
         <p class="sub">과목과 단계로 걸러 보세요. 카드를 누르면 포스타입의 실제 상품 페이지로 이동합니다.</p>
       </div>
-      <div class="free-bar">
+      <a class="free-bar" href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">
         <span class="tag">0원</span>
-        <b>🎁 무료 맛보기 — 전 과목 2학기 기말 함정 TOP 30 체크리스트</b>
+        <b><span class="em">🎁</span> 무료 맛보기 — 전 과목 2학기 기말 함정 TOP 30 체크리스트</b>
         <span class="d">살지 고르기 전에 먼저 0원으로 받아 보세요</span>
-        <a href="https://www.postype.com/@10min-note/post/23845589" target="_blank" rel="noopener">PDF 바로 받기 →</a>
-      </div>
+        <span class="go">PDF 바로 받기 →</span>
+      </a>
       <div class="filters">
         <div class="filter-row" role="group" aria-label="과목 필터">
           <button class="chip" data-filter="subject" data-value="all" aria-pressed="true">전체<span class="n">33</span></button>
