@@ -12,7 +12,7 @@
 | 경로 | 설명 |
 |---|---|
 | `index.html` | 사이트 전체(스타일·스크립트 포함 단일 파일) |
-| `covers/*.jpg` | 책 표지 480×600 (4:5), 포스타입 대표 이미지에서 추출 |
+| `covers/*.jpg` | 책 표지 480×600 (4:5), 최종 PDF 1쪽에서 직접 렌더(쪽수 배지 포함) |
 | `fonts/noto-*.woff2` | Noto Sans KR 400·500·700·800·900 서브셋 (사용 글자만) |
 | `robots.txt`, `sitemap.xml` | 검색 노출용 |
 
@@ -25,3 +25,7 @@
 책 목록·가격·링크는 워크스페이스의 `work/site-build/books.json`에서 관리하고,
 `python3 work/site-build/build_site.py && python3 work/site-build/build_covers.py && python3 work/site-build/build_fonts.py`
 순으로 다시 만든 뒤 이 저장소에 커밋·푸시하면 반영됩니다. 새 책이 늘어 글자가 추가되면 `build_fonts.py`가 폰트 서브셋을 다시 만들어 누락을 막습니다.
+
+- 쪽수가 바뀐 책(개정판·시험지판 교체)은 표지 안에 `A4 28P` 같은 쪽수 배지가 찍혀 있어 표지도 같이 갱신해야 합니다.
+  `python3 work/site-build/build_covers_pdf.py [slug ...]`가 `downloads/`의 최종 PDF 1쪽을 그대로 다시 그려 넣습니다(인자 없으면 33권 전부).
+- `build_site.py`는 빌드 끝에 `books.json`의 `pages`와 `downloads/` 최종 PDF 쪽수를 전수 대조해 `pages check: OK — 33/33 match PDF`를 찍습니다. MISMATCH가 보이면 books.json과 표지를 먼저 맞추세요.
