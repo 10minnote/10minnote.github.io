@@ -29,3 +29,18 @@
 - 쪽수가 바뀐 책(개정판·시험지판 교체)은 표지 안에 `A4 28P` 같은 쪽수 배지가 찍혀 있어 표지도 같이 갱신해야 합니다.
   `python3 work/site-build/build_covers_pdf.py [slug ...]`가 `downloads/`의 최종 PDF 1쪽을 그대로 다시 그려 넣습니다(인자 없으면 33권 전부).
 - `build_site.py`는 빌드 끝에 `books.json`의 `pages`와 `downloads/` 최종 PDF 쪽수를 전수 대조해 `pages check: OK — 33/33 match PDF`를 찍습니다. MISMATCH가 보이면 books.json과 표지를 먼저 맞추세요.
+
+## `/all/` — 전체 교재 스토어 (2026-12-14 신설)
+
+`https://10minnote.github.io/all/` 는 루트 쇼룸(기말 33권)과 별개로, **고1 영어 모의고사 3권 + 고1 일반 내신 39권**을 한 페이지에 모은 스토어입니다. 루트 `index.html`은 이 페이지 때문에 바뀌지 않습니다.
+
+| 경로 | 설명 |
+|---|---|
+| `all/index.html` | 스토어 페이지(정적 카드 + 검색·필터·미리보기 스크립트 1개) |
+| `all/books.json` | **교재 데이터 원본** — 제목·가격·포스타입 URL·이미지·단계·검색 키워드 |
+| `all/img/thumb/*.jpg` | 카드 썸네일 430px |
+| `all/img/full/*.jpg` | 미리보기 확대 1100px |
+
+- 교재를 추가할 때는 `all/books.json`에 항목을 넣고 `work/site-build-all/build_all.py`로 `all/index.html`과 이미지를 다시 만든 뒤 커밋합니다(`collect.py` → `build_all.py` 순).
+- 항목 필드: `grade`(고1·고2·고3·중등), `group`(탭 이름), `series`, `subject`, `unit`, `stage`(개념·단어 / 기본 / 킬러), `stage_label`, `title`, `subtitle`, `price`, `url`, `image`(downloads 원본 파일명), `pages`, `keywords`(검색어).
+- 탭·섹션은 `group` 값으로 자동 구성되므로, 새 학년·새 시리즈는 `books.json`에 넣고 `build_all.py`의 `GROUP_ORDER`에 이름만 더하면 됩니다.
