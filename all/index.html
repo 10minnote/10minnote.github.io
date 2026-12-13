@@ -792,7 +792,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div>
       <p class="eyebrow">고1 내신 · 영어 모의고사 · 전 42권</p>
       <h1 class="h1">필요한 교재만,<br><b>골라 담는 서가</b></h1>
-      <p class="lead">2026년 9월 고1 영어 모의고사 3종과 고1 일반 내신 39권(공통수학1·2, 통합과학1·2)을 한 페이지에 모았습니다.
+      <p class="lead">2026년 9월 고1 영어 모의고사 3종과 고1 내신 39권(공통수학1·2, 통합과학1·2)을 한 페이지에 모았습니다.
         과목·단계로 거르고, 단원 이름으로 바로 찾고, 포스타입에서 바로 여세요.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#shelf">교재 42권 보기</a>
@@ -862,13 +862,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <button class="tab" role="tab" data-g="통합과학1" aria-selected="false">통합과학1</button>
       <button class="tab" role="tab" data-g="통합과학2" aria-selected="false">통합과학2</button>
     </div>
-    <div class="chips">
-      <span class="chip-lb">단계</span>
-      <button class="chip" data-s="전체" aria-pressed="true">전체</button>
-      <button class="chip" data-s="개념" aria-pressed="false">개념·단어</button>
-      <button class="chip" data-s="기본" aria-pressed="false">기본·지문분석</button>
-      <button class="chip" data-s="킬러" aria-pressed="false">킬러·변형</button>
-    </div>
+    <div class="chips" id="chips" hidden></div>
   </div>
 
     <section class="sec" data-sec="eng" id="eng">
@@ -881,47 +875,47 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       </div>
       <div class="grid">
       <article class="card" data-g="영어 모의고사" data-s="단어" data-q="고1 영어 모의고사 고1 영어 모의고사 2026년 9월 학평 18~45번 단어편 [2026년 9월 고1 영어] 단어편 — 18~45번 25지문 필수 어휘 238개   유의어 반의어 (a4 43p) 25지문 238단어   지문 속 그 문장 그대로 예문   유의어 반의어   확인 테스트 100문항 단어 어휘 단어장 유의어 반의어 9월 모의고사 학평 영어 영어">
-        <button type="button" class="shot" data-full="img/full/eng-vocab.jpg" data-cap="[2026년 9월 고1 영어] 단어편 — 18~45번 25지문 필수 어휘 238개 · 유의어·반의어 (A4 43P)" aria-label="[2026년 9월 고1 영어] 단어편 — 18~45번 25지문 필수 어휘 238개 · 유의어·반의어 (A4 43P) 미리보기 크게 보기">
-          <img src="img/thumb/eng-vocab.jpg" alt="[2026년 9월 고1 영어] 단어편 — 18~45번 25지문 필수 어휘 238개 · 유의어·반의어 (A4 43P) 수록 내지 미리보기" width="430" height="322" loading="lazy" decoding="async">
+        <button type="button" class="shot" data-full="img/full/eng-vocab.jpg" data-cap="2026년 9월 고1 영어 · 단어편" aria-label="2026년 9월 고1 영어 · 단어편 미리보기 크게 보기">
+          <img src="img/thumb/eng-vocab.jpg" alt="2026년 9월 고1 영어 · 단어편 수록 내지 미리보기" width="430" height="322" loading="lazy" decoding="async">
           <span class="zoom">미리보기</span>
         </button>
         <div class="card-in">
           <p class="meta"><span class="srs">고1 영어 모의고사</span><span class="sep">·</span>2026년 9월 학평 18~45번<span class="sep">·</span><span class="stg">단어편</span></p>
-          <h3 class="ttl">[2026년 9월 고1 영어] 단어편 — 18~45번 25지문 필수 어휘 238개 · 유의어·반의어 (A4 43P)</h3>
+          <h3 class="ttl">2026년 9월 고1 영어 · 단어편</h3>
           <p class="sub">25지문 238단어 · 지문 속 그 문장 그대로 예문 · 유의어·반의어 · 확인 테스트 100문항</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 43P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23865390" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23865390" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
       <article class="card" data-g="영어 모의고사" data-s="기본" data-q="고1 영어 모의고사 고1 영어 모의고사 2026년 9월 학평 18~45번 지문분석편 [2026년 9월 고1 영어] 지문분석편 — 18~45번 28문항 원문 + 끊어읽기 해석 구문 (a4 28p) 실제 기출 원문 26쪽   끊어읽기   해석   주제 흐름   구문   출제 포인트   어휘 지문분석 해석 구문 끊어읽기 9월 학평 모의고사 영어 영어">
-        <button type="button" class="shot" data-full="img/full/eng-analysis.jpg" data-cap="[2026년 9월 고1 영어] 지문분석편 — 18~45번 28문항 원문 + 끊어읽기·해석·구문 (A4 28P)" aria-label="[2026년 9월 고1 영어] 지문분석편 — 18~45번 28문항 원문 + 끊어읽기·해석·구문 (A4 28P) 미리보기 크게 보기">
-          <img src="img/thumb/eng-analysis.jpg" alt="[2026년 9월 고1 영어] 지문분석편 — 18~45번 28문항 원문 + 끊어읽기·해석·구문 (A4 28P) 수록 내지 미리보기" width="430" height="322" loading="lazy" decoding="async">
+        <button type="button" class="shot" data-full="img/full/eng-analysis.jpg" data-cap="2026년 9월 고1 영어 · 지문분석편" aria-label="2026년 9월 고1 영어 · 지문분석편 미리보기 크게 보기">
+          <img src="img/thumb/eng-analysis.jpg" alt="2026년 9월 고1 영어 · 지문분석편 수록 내지 미리보기" width="430" height="322" loading="lazy" decoding="async">
           <span class="zoom">미리보기</span>
         </button>
         <div class="card-in">
           <p class="meta"><span class="srs">고1 영어 모의고사</span><span class="sep">·</span>2026년 9월 학평 18~45번<span class="sep">·</span><span class="stg">지문분석편</span></p>
-          <h3 class="ttl">[2026년 9월 고1 영어] 지문분석편 — 18~45번 28문항 원문 + 끊어읽기·해석·구문 (A4 28P)</h3>
+          <h3 class="ttl">2026년 9월 고1 영어 · 지문분석편</h3>
           <p class="sub">실제 기출 원문 26쪽 · 끊어읽기 · 해석 · 주제·흐름 · 구문 · 출제 포인트 · 어휘</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 28P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23865310" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23865310" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
       <article class="card" data-g="영어 모의고사" data-s="킬러" data-q="고1 영어 모의고사 고1 영어 모의고사 2026년 9월 학평 18~45번 변형지문편 [2026년 9월 고1 영어] 변형지문편 — 변형지문 21편   지문당 3제 (63문항) 원문을 살려 다시 쓴 변형지문 21편   실전 유형 3문항씩 63문항   원문 대조 해설 변형 변형문제 변형지문 9월 학평 모의고사 영어 63문항 영어">
-        <button type="button" class="shot" data-full="img/full/eng-variant.jpg" data-cap="[2026년 9월 고1 영어] 변형지문편 — 변형지문 21편 · 지문당 3제 (63문항)" aria-label="[2026년 9월 고1 영어] 변형지문편 — 변형지문 21편 · 지문당 3제 (63문항) 미리보기 크게 보기">
-          <img src="img/thumb/eng-variant.jpg" alt="[2026년 9월 고1 영어] 변형지문편 — 변형지문 21편 · 지문당 3제 (63문항) 수록 내지 미리보기" width="430" height="322" loading="lazy" decoding="async">
+        <button type="button" class="shot" data-full="img/full/eng-variant.jpg" data-cap="2026년 9월 고1 영어 · 변형지문편" aria-label="2026년 9월 고1 영어 · 변형지문편 미리보기 크게 보기">
+          <img src="img/thumb/eng-variant.jpg" alt="2026년 9월 고1 영어 · 변형지문편 수록 내지 미리보기" width="430" height="322" loading="lazy" decoding="async">
           <span class="zoom">미리보기</span>
         </button>
         <div class="card-in">
           <p class="meta"><span class="srs">고1 영어 모의고사</span><span class="sep">·</span>2026년 9월 학평 18~45번<span class="sep">·</span><span class="stg">변형지문편</span></p>
-          <h3 class="ttl">[2026년 9월 고1 영어] 변형지문편 — 변형지문 21편 · 지문당 3제 (63문항)</h3>
+          <h3 class="ttl">2026년 9월 고1 영어 · 변형지문편</h3>
           <p class="sub">원문을 살려 다시 쓴 변형지문 21편 · 실전 유형 3문항씩 63문항 · 원문 대조 해설</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 34P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864864" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864864" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -932,8 +926,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="sec-head">
         <p class="no">02</p>
         <div>
-          <h2>고1 일반 내신 시리즈 <span class="cnt">39권</span></h2>
-          <p class="desc">공통수학1·2, 통합과학1·2 — 단원별 <b>개념편 → 기본문제 50제 → 킬러 30제</b> 3단계. 전 문항 전수 검산, 해설 분리.</p>
+          <h2>고1 내신 <span class="cnt">39권</span></h2>
+          <p class="desc">공통수학1·2, 통합과학1·2 — <b>개념편 → 기본문제 50제 → 킬러 30제</b> 3단계. 전 문항 전수 검산, 해설 분리.</p>
         </div>
       </div>
       <div class="subsec" data-sub="공통수학1">
@@ -950,7 +944,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">다항식 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 24P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862286" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862286" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -965,7 +959,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">방정식과 부등식 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 24P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862492" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862492" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -980,7 +974,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">경우의 수 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 23P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862627" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862627" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -995,7 +989,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">행렬 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 22P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862835" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862835" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1010,7 +1004,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">다항식 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 26P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862377" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862377" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1025,7 +1019,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">방정식과 부등식 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 26P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862538" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862538" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1040,7 +1034,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">경우의 수 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 25P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862663" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862663" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1055,7 +1049,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">행렬 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 31P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862885" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862885" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1070,7 +1064,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">다항식 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 25P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862441" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862441" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1085,7 +1079,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">방정식과 부등식 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 25P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862573" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862573" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1100,7 +1094,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">경우의 수 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 28P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862709" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862709" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1115,7 +1109,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">행렬 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 26P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862935" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862935" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1135,7 +1129,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">도형의 방정식 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 26P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23862992" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23862992" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1150,7 +1144,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">집합과 명제 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 20P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863141" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863141" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1165,7 +1159,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">함수와 그래프 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 20P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863313" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863313" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1180,7 +1174,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">도형의 방정식 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 29P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863039" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863039" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1195,7 +1189,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">집합과 명제 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 28P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863205" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863205" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1210,7 +1204,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">함수와 그래프 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 29P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863369" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863369" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1225,7 +1219,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">도형의 방정식 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 27P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863092" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863092" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1240,7 +1234,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">집합과 명제 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 28P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863267" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863267" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1255,7 +1249,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">함수와 그래프 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 28P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863629" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863629" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1275,7 +1269,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">과학의 기초 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 20P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864273" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864273" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1290,7 +1284,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">물질과 규칙성 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 23P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864151" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864151" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1305,7 +1299,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">시스템과 상호작용 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 25P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864023" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864023" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1320,7 +1314,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">과학의 기초 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 34P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864245" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864245" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1335,7 +1329,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">물질과 규칙성 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 32P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864118" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864118" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1350,7 +1344,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">시스템과 상호작용 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 33P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863982" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863982" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1365,7 +1359,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">과학의 기초 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 33P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864200" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864200" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1380,7 +1374,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">물질과 규칙성 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 32P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864067" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864067" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1395,7 +1389,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">시스템과 상호작용 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 37P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23863925" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23863925" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1415,7 +1409,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">변화와 다양성 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 21P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864671" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864671" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1430,7 +1424,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">환경과 에너지 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 22P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864552" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864552" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1445,7 +1439,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">과학과 미래 사회 · 단원 핵심 개념 정리 + 확인 예제 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>1,900P</b><span class="pg">A4 22P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864426" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864426" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1460,7 +1454,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">변화와 다양성 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 35P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864632" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864632" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1475,7 +1469,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">환경과 에너지 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 35P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864515" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864515" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1490,7 +1484,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">과학과 미래 사회 · 단원별 기본 50문항 + 문항별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,300P</b><span class="pg">A4 34P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864343" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864343" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1505,7 +1499,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">변화와 다양성 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 36P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864581" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864581" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1520,7 +1514,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">환경과 에너지 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 35P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864469" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864469" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1535,7 +1529,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <p class="sub">과학과 미래 사회 · 최고난도 30문항 + 단계별 해설 · A4 PDF</p>
           <div class="foot">
             <p class="tag-price"><b>2,500P</b><span class="pg">A4 35P</span></p>
-            <a class="buy" href="https://www.postype.com/@10min-note/post/23864311" target="_blank" rel="noopener">포스타입에서 바로 보기<i aria-hidden="true">→</i></a>
+            <a class="buy" href="https://www.postype.com/@10min-note/post/23864311" target="_blank" rel="noopener">포스타입 바로가기<i aria-hidden="true">→</i></a>
           </div>
         </div>
       </article>
@@ -1573,7 +1567,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <h2>채널</h2>
       <ul>
         <li><a href="https://www.postype.com/@10min-note" target="_blank" rel="noopener">포스타입 @10min-note</a></li>
-        <li><a href="https://www.instagram.com/scie_ncpage/" target="_blank" rel="noopener">인스타그램 @scie_ncpage</a></li>
+        <li><a href="https://www.instagram.com/10min.note/" target="_blank" rel="noopener">인스타그램 @10min.note</a></li>
         <li><a href="https://www.postype.com/@10min-note/membership" target="_blank" rel="noopener">멤버십 패스 안내</a></li>
       </ul>
     </div>
@@ -1599,12 +1593,38 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 (function(){
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var chipsBox = document.getElementById('chips');
   var input = document.getElementById('q');
   var clear = document.getElementById('clear');
   var count = document.getElementById('count');
   var empty = document.getElementById('empty');
   var state = { g: '전체', s: '전체', q: '' };
+
+  function renderChips(){
+    if (state.g === '전체'){
+      chipsBox.hidden = true;
+      chipsBox.innerHTML = '';
+      return;
+    }
+    var opts = state.g === '영어 모의고사'
+      ? [['전체','전체'],['단어','단어편'],['기본','지문분석편'],['킬러','변형지문편']]
+      : [['전체','전체'],['개념','개념편'],['기본','기본문제 50제'],['킬러','킬러 30제']];
+    var html = '<span class="chip-lb">' + (state.g === '영어 모의고사' ? '구성' : '단계') + '</span>';
+    opts.forEach(function(o){
+      html += '<button class="chip" data-s="' + o[0] + '" aria-pressed="' + (state.s === o[0] ? 'true' : 'false') + '">' + o[1] + '</button>';
+    });
+    chipsBox.innerHTML = html;
+    chipsBox.hidden = false;
+    Array.prototype.forEach.call(chipsBox.querySelectorAll('.chip'), function(c){
+      c.addEventListener('click', function(){
+        state.s = c.dataset.s;
+        Array.prototype.forEach.call(chipsBox.querySelectorAll('.chip'), function(x){
+          x.setAttribute('aria-pressed', x === c ? 'true' : 'false');
+        });
+        apply();
+      });
+    });
+  }
 
   function tokens(){ return state.q.trim().toLowerCase().split(/\s+/).filter(Boolean); }
 
@@ -1641,14 +1661,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   tabs.forEach(function(t){
     t.addEventListener('click', function(){
       state.g = t.dataset.g;
+      state.s = '전체';
       tabs.forEach(function(x){ x.setAttribute('aria-selected', x === t ? 'true' : 'false'); });
-      apply();
-    });
-  });
-  chips.forEach(function(c){
-    c.addEventListener('click', function(){
-      state.s = c.dataset.s;
-      chips.forEach(function(x){ x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      renderChips();
       apply();
     });
   });
@@ -1691,6 +1706,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLb(); });
 
+  renderChips();
   apply();
 })();
 </script>
