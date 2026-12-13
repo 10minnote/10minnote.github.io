@@ -590,10 +590,10 @@
 @font-face{font-family:"Noto Sans KR";font-weight:800;font-display:swap;src:url(../fonts/noto-800.woff2) format("woff2")}
 @font-face{font-family:"Noto Sans KR";font-weight:900;font-display:swap;src:url(../fonts/noto-900.woff2) format("woff2")}
 :root{
-  --navy:#0E1B2C; --navy-2:#16263C; --navy-3:#1F3450;
-  --slate:#5C6B7F; --slate-2:#8B98A8; --ink:#131A24;
-  --bg:#F4F6F9; --card:#FFFFFF; --line:#E1E6ED; --line-2:#EDF0F4;
-  --blue:#2C5CA8; --blue-deep:#1B3F7C; --gold:#B98A2E;
+  --navy:#1E3A8A; --navy-2:#1E293B; --navy-3:#1D4ED8;
+  --slate:#475569; --slate-2:#64748B; --ink:#0F172A;
+  --bg:#F8FAFC; --card:#FFFFFF; --line:#E2E8F0; --line-2:#F1F5F9;
+  --blue:#2563EB; --blue-deep:#1D4ED8; --gold:#D97706;
   --sans:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
@@ -623,33 +623,31 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media(min-width:860px){.top nav{display:flex}.top-cta{margin-left:22px}}
 
 /* hero */
-.hero{background:var(--navy);color:#EDF1F6;position:relative;overflow:hidden;
-  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-  background-size:36px 36px}
-.hero::after{content:"";position:absolute;right:-140px;top:-160px;width:460px;height:460px;border-radius:50%;
-  background:radial-gradient(circle,rgba(76,128,210,.28),transparent 65%);pointer-events:none}
-.hero-in{position:relative;padding:44px 0 46px;display:grid;gap:26px}
-@media(min-width:900px){.hero-in{grid-template-columns:1.35fr .9fr;gap:40px;padding:58px 0 60px;align-items:end}}
-.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:#9FB1C7}
-.h1{margin:0;font-size:clamp(30px,6.4vw,50px);line-height:1.14;letter-spacing:-.045em;font-weight:900}
-.h1 b{color:#BBD3F4;font-weight:900}
-.lead{margin:16px 0 0;font-size:14.5px;line-height:1.75;color:#C6D2E0;max-width:36em}
-.hero-cta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border-radius:3px;font-size:13.5px;font-weight:800;letter-spacing:-.02em}
-.btn-primary{background:#fff;color:var(--navy)}
-.btn-primary:hover{background:#E8EEF7}
-.btn-ghost{border:1px solid rgba(255,255,255,.26);color:#EDF1F6}
-.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.hero{background:linear-gradient(180deg,#FFFFFF 0%,#EFF6FF 100%);color:var(--ink);position:relative;overflow:hidden;border-bottom:1px solid #DCE7F7}
+.hero::after{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.09),transparent 65%);pointer-events:none}
+.hero-in{position:relative;padding:34px 0 36px;display:grid;gap:22px}
+@media(min-width:900px){.hero-in{grid-template-columns:1.35fr .9fr;gap:36px;padding:44px 0 46px;align-items:end}}
+.eyebrow{margin:0 0 10px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--blue);font-weight:700}
+.h1{margin:0;font-size:clamp(28px,6vw,46px);line-height:1.15;letter-spacing:-.04em;font-weight:900;color:var(--ink)}
+.h1 b{color:var(--blue);font-weight:900}
+.lead{margin:14px 0 0;font-size:14.5px;line-height:1.75;color:var(--slate);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 17px;border-radius:6px;font-size:13.5px;font-weight:800;letter-spacing:-.02em}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-deep)}
+.btn-ghost{background:#fff;border:1px solid #CBD5E1;color:var(--ink)}
+.btn-ghost:hover{background:#F1F5F9}
 .passes{display:grid;gap:10px}
-.pass{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);padding:14px 15px;border-radius:3px}
-.pass h3{margin:0;font-size:13px;font-weight:800;letter-spacing:-.01em;color:#DCE6F2;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.pass h3 b{font-family:var(--mono);font-size:14px;color:#fff}
-.pass p{margin:6px 0 0;font-size:12px;line-height:1.6;color:#A9B8CB}
-.pass a{display:inline-block;margin-top:9px;font-size:11.5px;font-weight:700;color:#BBD3F4;border-bottom:1px solid rgba(187,211,244,.4);padding-bottom:1px}
+.pass{border:1px solid #DBEAFE;background:#FFFFFF;padding:14px 16px;border-radius:8px;box-shadow:0 4px 14px rgba(37,99,235,.05)}
+.pass h3{margin:0;font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pass h3 b{font-family:var(--mono);font-size:14.5px;color:var(--blue)}
+.pass p{margin:6px 0 0;font-size:12px;line-height:1.6;color:var(--slate)}
+.pass a{display:inline-block;margin-top:9px;font-size:12px;font-weight:700;color:var(--blue);border-bottom:1px solid rgba(37,99,235,.35);padding-bottom:1px}
 
 /* events */
-.evs{display:grid;gap:14px;margin:-22px 0 0;position:relative;z-index:2}
-@media(min-width:820px){.evs{grid-template-columns:1fr 1fr;margin-top:-26px}}
+.evs{display:grid;gap:14px;margin:20px 0 0;position:relative;z-index:2}
+@media(min-width:820px){.evs{grid-template-columns:1fr 1fr;margin-top:22px}}
 .ev{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px;box-shadow:0 8px 24px rgba(14,27,44,.06);position:relative;overflow:hidden}
 .ev::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--navy)}
 .ev--deal::before{background:var(--gold)}
@@ -737,17 +735,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .empty span{font-size:13px}
 
 /* guide */
-.guide{margin-top:44px;background:var(--navy);color:#D5DFEC;padding:40px 0 34px}
+.guide{margin-top:44px;background:#EFF4FA;color:var(--ink);padding:38px 0 32px;border-top:1px solid var(--line)}
 .guide-in{display:grid;gap:22px}
 @media(min-width:820px){.guide-in{grid-template-columns:1.1fr 1fr 1fr}}
-.guide h2{margin:0 0 12px;font-size:15px;font-weight:800;color:#fff;letter-spacing:-.02em}
-.guide p,.guide li{font-size:12.5px;line-height:1.75;color:#AEBDD0}
+.guide h2{margin:0 0 12px;font-size:15px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.guide p,.guide li{font-size:12.5px;line-height:1.75;color:var(--slate)}
 .guide ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
 .guide li{position:relative;padding-left:12px}
-.guide li::before{content:"";position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:50%;background:#6E86A6}
-.guide a{color:#BBD3F4;border-bottom:1px solid rgba(187,211,244,.35);padding-bottom:1px}
-.foot-line{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px 18px;
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:#8A9CB4}
+.guide li::before{content:"";position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:50%;background:var(--blue)}
+.guide a{color:var(--blue);border-bottom:1px solid rgba(37,99,235,.35);padding-bottom:1px}
+.foot-line{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px 18px;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:var(--slate-2)}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:100;display:none;background:rgba(9,15,24,.92);padding:18px;overflow:auto}
@@ -802,7 +800,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div class="passes">
       <div class="pass">
         <h3>올인원 패스 <b>월 9,900원</b></h3>
-        <p>고1 2학기 기말고사 33권 + 영어 모의고사 3권 + 공통수학1·2 21권 + 통합과학1·2 18권 — <b style="color:#fff">전권 무제한</b></p>
+        <p>고1 2학기 기말고사 33권 + 영어 모의고사 3권 + 공통수학1·2 21권 + 통합과학1·2 18권 — <b style="color:var(--blue)">전권 무제한</b></p>
         <a href="https://www.postype.com/@10min-note/membership" target="_blank" rel="noopener">멤버십 가입하기 →</a>
       </div>
       <div class="pass">
@@ -856,8 +854,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     </div>
     <div class="tabs" role="tablist" aria-label="분류 선택">
       <button class="tab" role="tab" data-cat="전체" aria-selected="true">전체</button>
-      <button class="tab" role="tab" data-cat="모의고사" aria-selected="false">영어 모의고사</button>
+      <button class="tab" role="tab" data-cat="직전대비" aria-selected="false">직전대비</button>
       <button class="tab" role="tab" data-cat="내신" aria-selected="false">내신</button>
+      <button class="tab" role="tab" data-cat="모의고사" aria-selected="false">수능·모의고사</button>
     </div>
     <div class="chips" id="row-grade" hidden></div>
     <div class="chips" id="row-term" hidden></div>
@@ -1537,6 +1536,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       </div>
     </section>
 
+  <div class="empty" id="prep-note" style="display:none">
+    <p>시험 직전대비 특강 (기말고사 4단계 33권)</p>
+    <span style="display:block;margin-bottom:14px">10분 컷 요약집 · 서술형 · 1등급 씹어먹기 직전대비 시리즈는 전용 페이지에서 바로 보실 수 있어요.</span>
+    <a class="ev-btn" href="https://10minnote.github.io/" style="display:inline-flex">직전대비 33권 보러가기 →</a>
+  </div>
   <div class="empty" id="empty">
     <p>찾는 교재가 없습니다.</p>
     <span>다른 단원 이름이나 유형으로 검색해 보세요. 예) 행렬 · 9월 · 변형 · 중화 · 집합</span>
@@ -1547,7 +1551,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <div class="wrap guide-in">
     <div>
       <h2>구매·열람 안내</h2>
-      <p>모든 교재는 <b style="color:#fff">포스타입(@10min-note)</b>에서 결제하고 내려받습니다. 이 페이지는 교재 안내와 포스타입 링크만 담당합니다.</p>
+      <p>모든 교재는 <b style="color:var(--ink)">포스타입(@10min-note)</b>에서 결제하고 내려받습니다. 이 페이지는 교재 안내와 포스타입 링크만 담당합니다.</p>
       <ul>
         <li>상품 형태: A4 PDF (태블릿·인쇄용) · 종이 교재 아님</li>
         <li>개인 학습용 · 무단 배포·재판매·2차 가공 금지</li>
@@ -1601,6 +1605,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   var clear = document.getElementById('clear');
   var count = document.getElementById('count');
   var empty = document.getElementById('empty');
+  var prepNote = document.getElementById('prep-note');
   var state = { cat: '전체', grade: '전체', term: '전체', subj: '전체', s: '전체', q: '' };
 
   function tokens(){ return state.q.trim().toLowerCase().split(/\s+/).filter(Boolean); }
@@ -1697,7 +1702,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       if (ok) shown++;
     });
     count.textContent = shown + ' / ' + cards.length + '권';
-    empty.style.display = shown ? 'none' : 'block';
+    if (state.cat === '직전대비'){
+      prepNote.style.display = 'block';
+      empty.style.display = 'none';
+    } else {
+      prepNote.style.display = 'none';
+      empty.style.display = shown ? 'none' : 'block';
+    }
 
     ['eng','gen'].forEach(function(k){
       var sec = document.querySelector('[data-sec="' + k + '"]');
