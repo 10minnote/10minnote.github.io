@@ -1509,6 +1509,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .btn-primary:hover{background:var(--blue-deep)}
 .btn-ghost{background:#fff;border:1px solid #CBD5E1;color:var(--ink)}
 .btn-ghost:hover{background:#F1F5F9}
+.btn-free{background:linear-gradient(135deg,#F59E0B,#D97706);color:#fff;box-shadow:0 6px 18px rgba(217,119,6,.28)}
+.btn-free:hover{background:linear-gradient(135deg,#D97706,#B45309)}
 .passes{display:grid;gap:10px}
 .pass{border:1px solid #DBEAFE;background:#FFFFFF;padding:14px 16px;border-radius:8px;box-shadow:0 4px 14px rgba(37,99,235,.05)}
 .pass h3{margin:0;font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 8px}
@@ -1519,6 +1521,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* events */
 .evs{display:grid;gap:14px;margin:20px 0 0;position:relative;z-index:2}
 @media(min-width:820px){.evs{grid-template-columns:1fr 1fr;margin-top:22px}}
+@media(min-width:1080px){.evs{grid-template-columns:1fr 1fr 1fr}}
 .ev{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px;box-shadow:0 8px 24px rgba(14,27,44,.06);position:relative;overflow:hidden}
 .ev::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--navy)}
 .ev--deal::before{background:var(--gold)}
@@ -1679,9 +1682,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <p class="lead">직전대비 33권 · 고1 내신 60권 · 고1 영어 모의고사 16권까지 총 109권을 한 페이지에 모았습니다.
         학년·학기·과목·단계로 거르고, 포스타입에서 바로 여세요.</p>
       <div class="hero-cta">
+        <a class="btn btn-free" href="https://www.postype.com/@10min-note/post/23868000" target="_blank" rel="noopener">🎁 무료 체험판 PDF 바로 받기(0원)</a>
         <a class="btn btn-primary" href="#shelf">교재 109권 보기</a>
         <a class="btn btn-ghost" href="#membership">멤버십 패스 안내</a>
       </div>
+      <p class="lead" style="margin:10px 0 0;font-size:12.5px;color:var(--slate-2)">
+        고1 2026년 9월 영어 모의고사 단어편 <b>18~23번 6지문 30단어</b>를 전체본과 같은 양식으로 담은 <b>10쪽 무료 체험판</b> — 로그인 없이 0원으로 내려받습니다.</p>
     </div>
     <div class="passes">
       <div class="pass">
@@ -1717,6 +1723,18 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       </ul>
       <a class="ev-btn" href="https://instagram.com/10min.note" target="_blank" rel="noopener">@10min.note DM 인증 →</a>
       <p class="ev-note">기프티콘은 포스타입 결제 확인 후 익일 발송됩니다.</p>
+    </article>
+    <article class="ev ev--deal">
+      <p class="ev-k">무료 자료 · 0원</p>
+      <h3>무료 체험판 PDF (10쪽)</h3>
+      <p>고1 2026년 9월 영어 모의고사 <b>18~23번 6지문 30단어</b> + 유의어·반의어 + 확인 테스트 40문항. 전체본과 똑같은 양식으로 만든 맛보기입니다.</p>
+      <ul>
+        <li>단어편 18~45번 25지문 238단어 중 18~23번 먼저</li>
+        <li>뜻 쓰기 20 · 유의어·반의어 연결 20 · 빠른 정답표</li>
+        <li>포스타입에서 0원으로 바로 내려받기</li>
+      </ul>
+      <a class="ev-btn" href="https://www.postype.com/@10min-note/post/23868000" target="_blank" rel="noopener">🎁 무료 체험판 받기(0원) →</a>
+      <p class="ev-note">결제·로그인 없이 열리는 전체 공개 포스트입니다.</p>
     </article>
     <article class="ev ev--deal">
       <p class="ev-k">이벤트 · 선착순 10명</p>
